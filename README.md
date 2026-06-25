@@ -1,0 +1,1 @@
+SYNTHOS — private trial downloads. See Releases.
